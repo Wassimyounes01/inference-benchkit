@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inference-benchkit"
+version = "0.1.0"
+description = "Compare local inference profiles with repeatable token-level checks."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+inference-benchkit = "inference_benchkit.__main__:main"
+
+[tool.setuptools]
+packages = ["inference_benchkit"]
+
+[tool.setuptools.package-data]
+inference_benchkit = ["cases.json", "NOTICE", "Apache-2.0.txt"]

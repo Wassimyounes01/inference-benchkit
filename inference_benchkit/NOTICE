@@ -1,0 +1,9 @@
+The repeatable token equality test draws on the parity approach of
+NeuralSplice, copyright 2026 Joshua Warren.
+https://github.com/joshuaswarren/neuralsplice
+
+The upstream project uses the Apache License, Version 2.0. See the
+accompanying Apache-2.0.txt for its license. This package implements
+a separate comparison for local completion responses. The upstream
+license applies to the upstream project. Model files and inference
+runtimes are supplied separately under their own terms.
