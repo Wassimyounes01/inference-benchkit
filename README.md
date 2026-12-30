@@ -4,6 +4,18 @@
 
 [Quick start](#quick-start) · [Read a result](#read-a-result) · [CPU profiles](#cpu-profiles) · [Run a comparison](#run-a-comparison) · [Custom cases](#custom-cases)
 
+## Did the model get faster or just answer differently?
+
+A trial setting produces 55 tokens per second instead of 50. That is a 10% increase in the fictional demo. If one reply now ends early or returns a different sequence of tokens, investigate the mismatch before treating it as an equivalent speedup.
+
+- **Evaluate a draft model** — Compare a regular run with one that uses a smaller model to suggest tokens. Check both speed and output agreement.
+- **Recheck a configuration change** — Repeat the same tasks with both profiles. Inspect inconsistent runs before changing the settings used by everyone.
+
+> [!TIP]
+> Run `python -m inference_benchkit demo`. Read `parity` alongside `median_delta_percent` in the resulting report.
+
+The demo uses fixed numbers. Measuring your computer requires compatible local models, an inference server and your own test cases.
+
 ## Quick start
 
 Use **Python 3.10+** from the repository root. The offline demo and launch preview need only the standard library. Neither starts a server.
