@@ -16,6 +16,18 @@ A trial setting produces 55 tokens per second instead of 50. That is a 10% incre
 
 The demo uses fixed numbers. Measuring your computer requires compatible local models, an inference server and your own test cases.
 
+## Check whether a faster model keeps returning the wrong label
+
+Timing two assistants on a few classification requests can show that one runs faster. Identical responses can still be wrong if both models misunderstand the same example.
+
+**Worked example** — Create a test case that expects `RETURN` for a customer sending a parcel back. In a synthetic trial, let both configurations produce `EXCHANGE` on every repeat with identical token IDs and stop reasons. The parity check should pass because the replies agree. Inspect `correct_cases` for each configuration. Both should report zero.
+
+**What you gain** — A team can ask two separate questions before switching settings. Did the output change, and did the old answer deserve to be preserved?
+
+**When to keep it simple** — For free-form writing, exact text equality is often too strict. Add human review for meaning and tone.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 ## Quick start
 
 Use **Python 3.10+** from the repository root. The offline demo and launch preview need only the standard library. Neither starts a server.
